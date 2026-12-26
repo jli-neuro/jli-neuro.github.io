@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jing Li | Computational Psychiatry</title>
+    <meta name="description" content="Jing Li, PhD candidate in Neuroscience at the Icahn School of Medicine at Mount Sinai. I study how self-efficacy beliefs form, update, and shape planning, with a focus on mania risk.">
     <style>
         :root {
             --bg-color: #ffffff;
@@ -142,6 +144,27 @@
             color: var(--meta-color);
         }
 
+        /* Publications */
+        h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin: 28px 0 12px;
+            color: #000;
+        }
+
+        .pubs a, .more a {
+            color: var(--link-color);
+            text-decoration: none;
+        }
+
+        .pubs a:hover, .more a:hover {
+            text-decoration: underline;
+        }
+
+        .more {
+            margin-top: 24px;
+        }
+
         /* Mobile Adjustments */
         @media (max-width: 600px) {
             h1 { font-size: 1.8rem; }
@@ -171,11 +194,12 @@
         <header>
             <div class="header-text">
                 <h1>Jing Li</h1>
-                <div class="subtitle">PhD Candidate at Icahn School of Medicine at Mount Sinai</div>
+                <div class="subtitle">PhD Candidate at Icahn School of Medicine at Mount Sinai<br>Incoming Postdoctoral Researcher at NYU, spring 2027</div>
 
                 <div class="links">
                     <a href="mailto:jing.li@icahn.mssm.edu">Email</a>
-
+                    <a href="https://scholar.google.com/citations?user=jWZ8YZcAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+                    <a href="https://github.com/jli-neuro" target="_blank" rel="noopener">GitHub</a>
                 </div>
             </div>
 
@@ -195,14 +219,16 @@
 
             <p>
                 I’m a PhD candidate in Neuroscience at the Icahn School of Medicine at Mount Sinai (New York, NY), working with
-                Dr. Angela Radulescu. I’m also affiliated with NYU through collaborations with Professor Mark Ho. I build
-                behavioral tasks and computational models to measure and explain individual differences in reward generalization
-                and self-efficacy beliefs, with a focus on mechanisms relevant to mania risks.
+                Dr. Angela Radulescu. I also collaborate with Professor Mark Ho at NYU, and I will join his lab as a
+                postdoctoral researcher in spring 2027. I build behavioral tasks and computational models to measure and explain
+                individual differences in reward generalization and self-efficacy beliefs, with a focus on mechanisms relevant to
+                mania risk. I also study whether large language models judge their own abilities accurately, and how
+                misjudging them hurts planning.
             </p>
 
             <p>
                 Prior to my PhD, I was a Research Assistant at Brigham and Women’s Hospital in Boston, where I built computational
-                pipelines for lesion network analysis. I hold a B.S. in Neuroscience from Duke University.
+                pipelines for lesion network analysis and worked on a randomized TMS trial. I hold a B.S. in Neuroscience from Duke University.
             </p>
 
             <p class="muted">
@@ -210,7 +236,65 @@
             </p>
         </section>
 
+        <section class="pubs">
+            <h2>Selected Publications</h2>
 
+            <h3>Self-efficacy and generalization</h3>
+            <ul>
+                <li>
+                    <strong>Li, J.</strong>, Malaviya, M., Bennett, D., &amp; Radulescu, A. (2026).
+                    <a href="https://doi.org/10.64898/2026.07.12.737635">Task-based value generalization correlates with positive overgeneralization and bipolar traits</a>.
+                    <em>bioRxiv</em>.
+                    [<a href="https://github.com/jli-neuro/fossil-hunt-value-generalization">code</a>]
+                </li>
+                <li>
+                    <strong>Li, J.</strong>, Robinson, S., Gruver, N., Allen, K. R., Radulescu, A., Ho, M. K., &amp; Sucholutsky, I. (2026).
+                    <a href="https://openreview.net/forum?id=rqNof4myyN">Why LLMs choose bad plans: Miscalibrated capability beliefs and their cost for planning</a>.
+                    <em>COLM 2026 Workshop on Agent Behavior</em>.
+                </li>
+                <li>
+                    <strong>Li, J.</strong>, Ho, M. K., &amp; Radulescu, A. (2026).
+                    Do you know what you can do? Measuring self-efficacy in sequential decision making.
+                    <em>Cognitive Computational Neuroscience (CCN)</em>.
+                </li>
+                <li>
+                    <strong>Li, J.</strong>, Ho, M. K., &amp; Radulescu, A. (2025).
+                    Act-Now vs. Look-Ahead: A dual-&beta; framework of self-efficacy in reinforcement learning.
+                    <em>Reinforcement Learning and Decision Making (RLDM)</em>.
+                </li>
+                <li>
+                    <strong>Li, J.</strong>, &amp; Radulescu, A. (2024).
+                    <a href="https://escholarship.org/uc/item/78m0779f">Dynamic self-efficacy as a computational mechanism of mania emergence</a>.
+                    <em>Proceedings of the Annual Meeting of the Cognitive Science Society, 46</em>.
+                </li>
+            </ul>
+
+            <h3>Brain stimulation and lesion mapping</h3>
+            <ul>
+                <li>
+                    Taylor, J. J., <strong>Li, J.</strong>, et al. (2026).
+                    <a href="https://doi.org/10.1038/s41380-026-03535-1">Circuit-targeted modulation of anxiety symptoms in individuals with major depression: A randomized head-to-head TMS trial</a>.
+                    <em>Molecular Psychiatry, 31</em>(8), 4525&ndash;4534.
+                </li>
+                <li>
+                    Kletenik, I., &hellip; <strong>Li, J.</strong>, &hellip; &amp; Fox, M. D. (2023).
+                    <a href="https://doi.org/10.1007/s00415-023-11907-8">Multiple sclerosis lesions that impair memory map to a connected memory circuit</a>.
+                    <em>Journal of Neurology, 270</em>(11), 5211&ndash;5222.
+                </li>
+                <li>
+                    Ganos, C., &hellip; <strong>Li, J.</strong>, &hellip; &amp; Horn, A. (2022).
+                    <a href="https://doi.org/10.1093/brain/awac009">A neural network for tics: insights from causal brain lesions and deep brain stimulation</a>.
+                    <em>Brain, 145</em>(12), 4385&ndash;4397.
+                </li>
+                <li>
+                    Kim, N. Y., &hellip; <strong>Li, J.</strong>, &hellip; &amp; Fox, M. D. (2022).
+                    <a href="https://doi.org/10.1002/ana.26468">Network effects of brain lesions causing central poststroke pain</a>.
+                    <em>Annals of Neurology, 92</em>(5), 834&ndash;845.
+                </li>
+            </ul>
+
+            <p class="more"><a href="https://scholar.google.com/citations?user=jWZ8YZcAAAAJ" target="_blank" rel="noopener">Full list on Google Scholar</a></p>
+        </section>
 
     </div>
 
